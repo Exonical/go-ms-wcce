@@ -24,7 +24,7 @@ This module provides the building blocks for implementing a WCCE-compatible cert
 ## Usage
 
 ```go
-import "github.com/bryce/go-ms-wcce"
+import "github.com/exonical/go-ms-wcce"
 
 // Sanitize a CA common name
 short := wcce.SanitizeCN("My Long CA Name With Special Characters!")
