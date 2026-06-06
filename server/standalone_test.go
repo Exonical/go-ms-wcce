@@ -3,7 +3,7 @@ package server
 import (
 	"testing"
 
-	"github.com/bryce/go-ms-wcce"
+	"github.com/Exonical/go-ms-wcce"
 )
 
 // mockPolicy is a simple CAPolicy for testing.
