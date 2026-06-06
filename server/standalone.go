@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/Exonical/go-ms-wcce"
+	wcce "github.com/exonical/go-ms-wcce"
 )
 
 // CAPolicy is the interface that a CA policy algorithm must implement.

@@ -1,3 +1,3 @@
-module github.com/Exonical/go-ms-wcce
+module github.com/exonical/go-ms-wcce
 
-go 1.26.1
+go 1.26.4
